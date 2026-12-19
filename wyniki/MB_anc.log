@@ -1,0 +1,113 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    zofia-LOQ-15IAX9 (AVX2, FMA3, 30 GB RAM)
+Command: iqtree -s wyniki/MB_trim.fasta -te wyniki/MB_czyste.nwk -m Q.PLANT+G4 --ancestral -o Gallus_gallus --prefix wyniki/MB_anc -redo --quiet
+Seed:    201986 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 18:36:52 2026
+Kernel:  AVX+FMA - 1 threads (12 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 12 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file wyniki/MB_trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.000189066 secs using 33.32% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000192165 secs using 33.3% CPU
+Alignment has 62 sequences with 154 columns, 120 distinct patterns
+69 parsimony-informative, 36 singleton sites, 49 constant sites
+                            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.5974e-05 secs using 31.3% CPU
+   1  Physeter_macrocephalus        0.00%    passed     99.97%
+   2  Mesoplodon_densirostris       0.00%    passed     99.44%
+   3  Globicephala_melas            0.00%    passed    100.00%
+   4  Delphinapterus_leucas         0.00%    passed    100.00%
+   5  Monodon_monoceros             0.00%    passed    100.00%
+   6  Kogia_breviceps               0.00%    passed     98.48%
+   7  Tursiops_truncatus            0.00%    passed    100.00%
+   8  Orcinus_orca                  0.00%    passed    100.00%
+   9  Phocoena_phocoena             0.00%    passed    100.00%
+  10  Lipotes_vexillifer            0.00%    passed    100.00%
+  11  Balaenoptera_acutorostrata    0.00%    passed     99.97%
+  12  Balaenoptera_musculus         0.00%    passed    100.00%
+  13  Balaenoptera_physalus         0.00%    passed     99.93%
+  14  Mirounga_angustirostris       0.00%    passed     98.98%
+  15  Leptonychotes_weddellii       0.00%    passed     99.90%
+  16  Phoca_vitulina                0.00%    passed     99.97%
+  17  Halichoerus_grypus            0.00%    passed     99.97%
+  18  Neomonachus_schauinslandi     0.00%    passed     99.99%
+  19  Zalophus_californianus        0.00%    passed    100.00%
+  20  Eumetopias_jubatus            0.00%    passed    100.00%
+  21  Callorhinus_ursinus           0.00%    passed    100.00%
+  22  Odobenus_rosmarus             0.00%    passed    100.00%
+  23  Trichechus_manatus            0.00%    passed     95.60%
+  24  Enhydra_lutris                0.00%    passed    100.00%
+  25  Lutra_lutra                   0.00%    passed    100.00%
+  26  Neogale_vison                 0.00%    passed    100.00%
+  27  Ursus_maritimus               0.00%    passed    100.00%
+  28  Castor_canadensis             0.00%    passed     99.97%
+  29  Hippopotamus_amphibius        0.00%    passed     83.22%
+  30  Condylura_cristata            0.00%    passed    100.00%
+  31  Ornithorhynchus_anatinus      0.00%    passed    100.00%
+  32  Bos_taurus                    0.00%    passed     99.93%
+  33  Bubalus_bubalis               0.00%    passed     99.97%
+  34  Ovis_aries                    0.00%    passed     99.99%
+  35  Capra_hircus                  0.00%    passed     99.99%
+  36  Sus_scrofa                    0.00%    passed    100.00%
+  37  Camelus_dromedarius           0.00%    passed    100.00%
+  38  Canis_lupus_familiaris        0.00%    passed    100.00%
+  39  Felis_catus                   0.00%    passed    100.00%
+  40  Panthera_tigris               0.00%    passed    100.00%
+  41  Ailuropoda_melanoleuca        0.00%    passed    100.00%
+  42  Mustela_putorius              0.00%    passed     99.99%
+  43  Meles_meles                   0.00%    passed    100.00%
+  44  Mus_musculus                  0.00%    passed     96.73%
+  45  Rattus_norvegicus             0.00%    passed     88.26%
+  46  Cavia_porcellus               0.00%    passed    100.00%
+  47  Microtus_ochrogaster          0.65%    passed     87.07%
+  48  Mesocricetus_auratus          0.00%    passed     99.81%
+  49  Heterocephalus_glaber        10.39%    failed      4.83%
+  50  Oryctolagus_cuniculus         0.00%    passed    100.00%
+  51  Equus_caballus                0.00%    passed    100.00%
+  52  Ceratotherium_simum           0.00%    passed    100.00%
+  53  Loxodonta_africana            0.00%    passed    100.00%
+  54  Homo_sapiens                  0.00%    passed     97.55%
+  55  Pan_troglodytes               0.00%    passed     98.00%
+  56  Macaca_mulatta                0.00%    passed    100.00%
+  57  Pongo_abelii                  0.00%    passed    100.00%
+  58  Myotis_lucifugus              0.00%    passed     99.65%
+  59  Pteropus_vampyrus             0.00%    passed    100.00%
+  60  Monodelphis_domestica         0.00%    passed     99.85%
+  61  Sarcophilus_harrisii          0.00%    passed     99.79%
+  62  Gallus_gallus                 0.00%    passed     99.90%
+****  TOTAL                         0.18%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+Reading input tree file wyniki/MB_czyste.nwk ...
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2772.234
+2. Current log-likelihood: -2765.674
+3. Current log-likelihood: -2765.575
+Optimal log-likelihood: -2765.575
+Gamma shape alpha: 0.606
+Parameters optimization took 3 rounds (0.221 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -2765.575
+Ancestral state probabilities printed to wyniki/MB_anc.state
+Total tree length: 3.932
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 0.280 sec (0h:0m:0s)
+Total wall-clock time used: 0.303 sec (0h:0m:0s)
+
+Analysis results written to: 
+  IQ-TREE report:                wyniki/MB_anc.iqtree
+  Maximum-likelihood tree:       wyniki/MB_anc.treefile
+  Ancestral state:               wyniki/MB_anc.state
+  Screen log file:               wyniki/MB_anc.log
+
+Date and Time: Sun Dec 13 18:36:52 2026

@@ -1,0 +1,6 @@
+Homo_sapiens,Gallus_gallus -319
+Bos_taurus,Ovis_aries -24.1
+Homo_sapiens,Macaca_mulatta -28.9
+Felis_catus,Panthera_tigris -13.8
+Mus_musculus,Mesocricetus_auratus -26.9
+Monodelphis_domestica,Sarcophilus_harrisii -74

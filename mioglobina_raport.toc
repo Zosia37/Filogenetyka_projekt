@@ -1,0 +1,9 @@
+\babel@toc {polish}{}\relax 
+\contentsline {section}{\numberline {1}Wstęp}{1}{section.1}%
+\contentsline {section}{\numberline {2}Pytania badawcze i~hipotezy}{2}{section.2}%
+\contentsline {section}{\numberline {3}Czego oczekujemy}{3}{section.3}%
+\contentsline {section}{\numberline {4}Dane}{3}{section.4}%
+\contentsline {section}{\numberline {5}Metody}{5}{section.5}%
+\contentsline {section}{\numberline {6}Wyniki}{8}{section.6}%
+\contentsline {section}{\numberline {7}Dyskusja}{19}{section.7}%
+\contentsline {section}{\numberline {8}Literatura}{22}{section.8}%

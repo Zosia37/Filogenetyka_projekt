@@ -1,0 +1,214 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: wyniki/MB_trim.fasta
+Type of analysis: tree reconstruction
+Random seed number: 658882
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 62 sequences with 154 amino-acid sites
+Number of constant sites: 49 (= 31.8182% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 49 (= 31.8182% of all sites)
+Number of parsimony informative sites: 69
+Number of distinct site patterns: 120
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: WAG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.6295
+
+ Category  Relative_rate  Proportion
+  1         0.0592         0.2500
+  2         0.3283         0.2500
+  3         0.8957         0.2500
+  4         2.7168         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2807.5059 (s.e. 205.4960)
+Unconstrained log-likelihood (without tree): -708.0929
+Number of free parameters (#branches + #model parameters): 122
+Akaike information criterion (AIC) score: 5859.0118
+Corrected Akaike information criterion (AICc) score: 6827.1408
+Bayesian information criterion (BIC) score: 6229.5200
+
+Total tree length (sum of branch lengths): 3.4763
+Sum of internal branch lengths: 1.2022 (34.5831% of tree length)
+
+WARNING: 9 near-zero internal branches (<0.0065) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Gallus_gallus' is drawn at root
+
+                                                         +**Physeter_macrocephalus
+                                                   +-----|
+                                                   |     +--Kogia_breviceps
+                                                +--|
+                                                |  |     +--Balaenoptera_acutorostrata
+                                                |  |  +--|
+                                                |  |  |  +--Balaenoptera_physalus
+                                                |  +--|
+                                                |     +**Balaenoptera_musculus
+                                             +--|
+                                             |  +-------Mesoplodon_densirostris
+                                          +--|
+                                          |  |           +--Globicephala_melas
+                                          |  |        +--|
+                                          |  |        |  +**Orcinus_orca
+                                          |  |     +--|
+                                          |  |     |  +**Tursiops_truncatus
+                                          |  |  +--|
+                                          |  |  |  +--Lipotes_vexillifer
+                                          |  +--|
+                                          |     |     +**Delphinapterus_leucas
+                                          |     |  +**|
+                                          |     |  |  +--Monodon_monoceros
+                                          |     +--|
+                                          |        +--Phocoena_phocoena
+                                       +**|
+                                       |  +--Equus_caballus
+                                    +--|
+                                    |  |  +-----Hippopotamus_amphibius
+                                    |  +--|
+                                    |     +--Ceratotherium_simum
+                                 +--|
+                                 |  |          +**Bos_taurus
+                                 |  |       +--|
+                                 |  |       |  +--Bubalus_bubalis
+                                 |  +-------|
+                                 |          |  +--Ovis_aries
+                                 |          +**|
+                                 |             +**Capra_hircus
+                              +--|
+                              |  +--Camelus_dromedarius
+                           +--|
+                           |  |           +------Condylura_cristata
+                           |  |        +--|
+                           |  |        |  +---------------Myotis_lucifugus
+                           |  |     +**|
+                           |  |     |  |   +---------Ornithorhynchus_anatinus
+                           |  |     |  +---|
+                           |  |     |      |  +--Monodelphis_domestica
+                           |  |     |      +--|
+                           |  |     |         +--Sarcophilus_harrisii
+                           |  |  +--|
+                           |  |  |  +--Pteropus_vampyrus
+                           |  +--|
+                           |     |        +**Homo_sapiens
+                           |     |     +--|
+                           |     |     |  +--Pan_troglodytes
+                           |     |  +--|
+                           |     |  |  +**Pongo_abelii
+                           |     +--|
+                           |        +--Macaca_mulatta
+                        +--|
+                        |  +--Sus_scrofa
+                     +--|
+                     |  |           +----Trichechus_manatus
+                     |  |        +--|
+                     |  |        |  +-----------Loxodonta_africana
+                     |  |     +--|
+                     |  |     |  +---Castor_canadensis
+                     |  |  +--|
+                     |  |  |  +----Oryctolagus_cuniculus
+                     |  +**|
+                     |     |               +--Mus_musculus
+                     |     |            +--|
+                     |     |            |  +-------Microtus_ochrogaster
+                     |     |        +---|
+                     |     |        |   +---Rattus_norvegicus
+                     |     |  +-----|
+                     |     |  |     +---Mesocricetus_auratus
+                     |     +--|
+                     |        |  +--Cavia_porcellus
+                     |        +--|
+                     |           +--------------------------------------------Heterocephalus_glaber
+                  +--|
+                  |  +**Ursus_maritimus
+               +**|
+               |  |            +--Mirounga_angustirostris
+               |  |         +**|
+               |  |         |  |  +**Leptonychotes_weddellii
+               |  |         |  +--|
+               |  |         |     |  +**Phoca_vitulina
+               |  |         |     +--|
+               |  |         |        +**Halichoerus_grypus
+               |  |  +------|
+               |  |  |      +--Neomonachus_schauinslandi
+               |  +--|
+               |     |        +**Zalophus_californianus
+               |     |     +--|
+               |     |     |  +**Eumetopias_jubatus
+               |     |  +--|
+               |     |  |  +**Callorhinus_ursinus
+               |     +--|
+               |        +--Odobenus_rosmarus
+            +--|
+            |  |  +--Enhydra_lutris
+            |  +**|
+            |     +**Lutra_lutra
+         +**|
+         |  |   +--Felis_catus
+         |  +---|
+         |      +--Panthera_tigris
+      +--|
+      |  +--Ailuropoda_melanoleuca
+   +--|
+   |  |  +--Mustela_putorius
+   |  +--|
+   |     +**Meles_meles
++--|
+|  +--Neogale_vison
+|
++--Canis_lupus_familiaris
+|
++---------------------------Gallus_gallus
+
+Tree in newick format:
+
+(((((((((((((((((((Physeter_macrocephalus:0.0000025995,Kogia_breviceps:0.0305447569):0.0643482723,((Balaenoptera_acutorostrata:0.0070643017,Balaenoptera_physalus:0.0147366133):0.0147804280,Balaenoptera_musculus:0.0000026917):0.0220347460):0.0127087477,Mesoplodon_densirostris:0.0864453584):0.0196646831,((((Globicephala_melas:0.0074091862,Orcinus_orca:0.0000010000):0.0074217508,Tursiops_truncatus:0.0000010000):0.0229142061,Lipotes_vexillifer:0.0151559397):0.0088549975,((Delphinapterus_leucas:0.0000024532,Monodon_monoceros:0.0076223406):0.0000028951,Phocoena_phocoena:0.0229719626):0.0065946262):0.0292776572):0.0343517722,Equus_caballus:0.0389359811):0.0061957892,(Hippopotamus_amphibius:0.0622747420,Ceratotherium_simum:0.0308753760):0.0092669928):0.0147090542,((Bos_taurus:0.0000026525,Bubalus_bubalis:0.0224821979):0.0147690496,(Ovis_aries:0.0147938895,Capra_hircus:0.0000023182):0.0000024087):0.0860624868):0.0097623264,Camelus_dromedarius:0.0151992467):0.0313389123,((((Condylura_cristata:0.0756560830,Myotis_lucifugus:0.1716454398):0.0086205047,(Ornithorhynchus_anatinus:0.1081458477,(Monodelphis_domestica:0.0348831180,Sarcophilus_harrisii:0.0399195992):0.0227513907):0.0434734288):0.0043588215,Pteropus_vampyrus:0.0153117433):0.0150667638,(((Homo_sapiens:0.0000010000,Pan_troglodytes:0.0075275582):0.0149094602,Pongo_abelii:0.0000024729):0.0223895663,Macaca_mulatta:0.0147710385):0.0230664722):0.0238115176):0.0070129107,Sus_scrofa:0.0077501768):0.0153574121,((((Trichechus_manatus:0.0572387894,Loxodonta_africana:0.1313793798):0.0320464194,Castor_canadensis:0.0442514963):0.0096133128,Oryctolagus_cuniculus:0.0545213861):0.0166562301,((((Mus_musculus:0.0124570678,Microtus_ochrogaster:0.0855477658):0.0334278988,Rattus_norvegicus:0.0431676683):0.0501244192,Mesocricetus_auratus:0.0435773443):0.0704160321,(Cavia_porcellus:0.0112711795,Heterocephalus_glaber:0.4574288617):0.0289190917):0.0238694935):0.0000021408):0.0227284827,Ursus_maritimus:0.0000020607):0.0075182086,(((Mirounga_angustirostris:0.0222321730,(Leptonychotes_weddellii:0.0000010000,(Phoca_vitulina:0.0000010000,Halichoerus_grypus:0.0000010000):0.0146961251):0.0147335533):0.0000027913,Neomonachus_schauinslandi:0.0072943978):0.0783073908,(((Zalophus_californianus:0.0000020828,Eumetopias_jubatus:0.0000010000):0.0151624513,Callorhinus_ursinus:0.0000024672):0.0074669301,Odobenus_rosmarus:0.0076011514):0.0309637552):0.0227220166):0.0057498481,(Enhydra_lutris:0.0074582412,Lutra_lutra:0.0000010000):0.0059223929):0.0107807754,(Felis_catus:0.0073859702,Panthera_tigris:0.0149165133):0.0470420219):0.0000021896,Ailuropoda_melanoleuca:0.0074427834):0.0077382854,(Mustela_putorius:0.0301875728,Meles_meles:0.0000022723):0.0147566560):0.0226860764,Neogale_vison:0.0152645994):0.0221513053,Canis_lupus_familiaris:0.0380085630,Gallus_gallus:0.2934659976);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t wyniki/MB_model_WAG_G4.treefile -m "WAG+G4{0.629522}" --length 154
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s wyniki/MB_trim.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s wyniki/MB_trim.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 13 18:33:27 2026
+Total CPU time used: 93.9994 seconds (0h:1m:33s)
+Total wall-clock time used: 94.032 seconds (0h:1m:34s)
+

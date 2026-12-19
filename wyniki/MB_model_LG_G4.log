@@ -1,0 +1,175 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    zofia-LOQ-15IAX9 (AVX2, FMA3, 30 GB RAM)
+Command: iqtree -s wyniki/MB_trim.fasta -m LG+G4 -o Gallus_gallus --prefix wyniki/MB_model_LG_G4 -redo --quiet
+Seed:    935951 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 18:30:40 2026
+Kernel:  AVX+FMA - 1 threads (12 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 12 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file wyniki/MB_trim.fasta ... Fasta format detected
+Reading fasta file: done in 0.000194073 secs using 49.98% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000203133 secs using 49.23% CPU
+Alignment has 62 sequences with 154 columns, 120 distinct patterns
+69 parsimony-informative, 36 singleton sites, 49 constant sites
+                            Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.09944e-05 secs using 90.34% CPU
+   1  Physeter_macrocephalus        0.00%    passed     99.97%
+   2  Mesoplodon_densirostris       0.00%    passed     99.44%
+   3  Globicephala_melas            0.00%    passed    100.00%
+   4  Delphinapterus_leucas         0.00%    passed    100.00%
+   5  Monodon_monoceros             0.00%    passed    100.00%
+   6  Kogia_breviceps               0.00%    passed     98.48%
+   7  Tursiops_truncatus            0.00%    passed    100.00%
+   8  Orcinus_orca                  0.00%    passed    100.00%
+   9  Phocoena_phocoena             0.00%    passed    100.00%
+  10  Lipotes_vexillifer            0.00%    passed    100.00%
+  11  Balaenoptera_acutorostrata    0.00%    passed     99.97%
+  12  Balaenoptera_musculus         0.00%    passed    100.00%
+  13  Balaenoptera_physalus         0.00%    passed     99.93%
+  14  Mirounga_angustirostris       0.00%    passed     98.98%
+  15  Leptonychotes_weddellii       0.00%    passed     99.90%
+  16  Phoca_vitulina                0.00%    passed     99.97%
+  17  Halichoerus_grypus            0.00%    passed     99.97%
+  18  Neomonachus_schauinslandi     0.00%    passed     99.99%
+  19  Zalophus_californianus        0.00%    passed    100.00%
+  20  Eumetopias_jubatus            0.00%    passed    100.00%
+  21  Callorhinus_ursinus           0.00%    passed    100.00%
+  22  Odobenus_rosmarus             0.00%    passed    100.00%
+  23  Trichechus_manatus            0.00%    passed     95.60%
+  24  Enhydra_lutris                0.00%    passed    100.00%
+  25  Lutra_lutra                   0.00%    passed    100.00%
+  26  Neogale_vison                 0.00%    passed    100.00%
+  27  Ursus_maritimus               0.00%    passed    100.00%
+  28  Castor_canadensis             0.00%    passed     99.97%
+  29  Hippopotamus_amphibius        0.00%    passed     83.22%
+  30  Condylura_cristata            0.00%    passed    100.00%
+  31  Ornithorhynchus_anatinus      0.00%    passed    100.00%
+  32  Bos_taurus                    0.00%    passed     99.93%
+  33  Bubalus_bubalis               0.00%    passed     99.97%
+  34  Ovis_aries                    0.00%    passed     99.99%
+  35  Capra_hircus                  0.00%    passed     99.99%
+  36  Sus_scrofa                    0.00%    passed    100.00%
+  37  Camelus_dromedarius           0.00%    passed    100.00%
+  38  Canis_lupus_familiaris        0.00%    passed    100.00%
+  39  Felis_catus                   0.00%    passed    100.00%
+  40  Panthera_tigris               0.00%    passed    100.00%
+  41  Ailuropoda_melanoleuca        0.00%    passed    100.00%
+  42  Mustela_putorius              0.00%    passed     99.99%
+  43  Meles_meles                   0.00%    passed    100.00%
+  44  Mus_musculus                  0.00%    passed     96.73%
+  45  Rattus_norvegicus             0.00%    passed     88.26%
+  46  Cavia_porcellus               0.00%    passed    100.00%
+  47  Microtus_ochrogaster          0.65%    passed     87.07%
+  48  Mesocricetus_auratus          0.00%    passed     99.81%
+  49  Heterocephalus_glaber        10.39%    failed      4.83%
+  50  Oryctolagus_cuniculus         0.00%    passed    100.00%
+  51  Equus_caballus                0.00%    passed    100.00%
+  52  Ceratotherium_simum           0.00%    passed    100.00%
+  53  Loxodonta_africana            0.00%    passed    100.00%
+  54  Homo_sapiens                  0.00%    passed     97.55%
+  55  Pan_troglodytes               0.00%    passed     98.00%
+  56  Macaca_mulatta                0.00%    passed    100.00%
+  57  Pongo_abelii                  0.00%    passed    100.00%
+  58  Myotis_lucifugus              0.00%    passed     99.65%
+  59  Pteropus_vampyrus             0.00%    passed    100.00%
+  60  Monodelphis_domestica         0.00%    passed     99.85%
+  61  Sarcophilus_harrisii          0.00%    passed     99.79%
+  62  Gallus_gallus                 0.00%    passed     99.90%
+****  TOTAL                         0.18%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: Halichoerus_grypus is identical to Phoca_vitulina but kept for subsequent analysis
+NOTE: Eumetopias_jubatus is identical to Zalophus_californianus but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000120878 secs using 100.1% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.004 seconds
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -2848.129
+2. Current log-likelihood: -2826.928
+Optimal log-likelihood: -2826.862
+Gamma shape alpha: 0.616
+Parameters optimization took 2 rounds (0.151 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.240067 secs using 99.99% CPU
+Computing ML distances took 0.240142 sec (of wall-clock time) 0.240131 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000128984 secs using 48.84% CPU
+Constructing RapidNJ tree: done in 0.000205994 secs
+Computing RapidNJ tree took 0.000356 sec (of wall-clock time) 0.000067 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -2852.864
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.380 second
+Computing log-likelihood of 98 initial trees ... 1.606 seconds
+Current best score: -2817.800
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -2808.724
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -2803.520
+Iteration 10 / LogL: -2808.112 / Time: 0h:0m:5s
+Iteration 20 / LogL: -2816.927 / Time: 0h:0m:9s
+Finish initializing candidate tree set (20)
+Current best tree score: -2803.520 / CPU time: 8.677
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 25: -2803.339
+Iteration 30 / LogL: -2804.124 / Time: 0h:0m:14s (0h:0m:46s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 32: -2802.933
+Iteration 40 / LogL: -2815.327 / Time: 0h:0m:18s (0h:0m:44s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 42: -2801.978
+Iteration 50 / LogL: -2802.999 / Time: 0h:0m:23s (0h:0m:43s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 58: -2801.126
+Iteration 60 / LogL: -2801.981 / Time: 0h:0m:28s (0h:0m:46s left)
+Iteration 70 / LogL: -2842.016 / Time: 0h:0m:32s (0h:0m:41s left)
+Iteration 80 / LogL: -2801.127 / Time: 0h:0m:37s (0h:0m:36s left)
+Iteration 90 / LogL: -2807.934 / Time: 0h:0m:41s (0h:0m:32s left)
+Iteration 100 / LogL: -2801.428 / Time: 0h:0m:46s (0h:0m:27s left)
+UPDATE BEST LOG-LIKELIHOOD: -2801.126
+Iteration 110 / LogL: -2810.423 / Time: 0h:0m:50s (0h:0m:22s left)
+Iteration 120 / LogL: -2803.228 / Time: 0h:0m:55s (0h:0m:17s left)
+Iteration 130 / LogL: -2801.126 / Time: 0h:0m:59s (0h:0m:12s left)
+Iteration 140 / LogL: -2802.063 / Time: 0h:1m:4s (0h:0m:8s left)
+Iteration 150 / LogL: -2801.127 / Time: 0h:1m:8s (0h:0m:3s left)
+TREE SEARCH COMPLETED AFTER 159 ITERATIONS / Time: 0h:1m:12s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2801.126
+Optimal log-likelihood: -2801.126
+Gamma shape alpha: 0.617
+Parameters optimization took 1 rounds (0.045 sec)
+BEST SCORE FOUND : -2801.126
+Total tree length: 3.603
+
+Total number of iterations: 159
+CPU time used for tree search: 72.088 sec (0h:1m:12s)
+Wall-clock time used for tree search: 72.106 sec (0h:1m:12s)
+Total CPU time used: 72.675 sec (0h:1m:12s)
+Total wall-clock time used: 72.704 sec (0h:1m:12s)
+
+Analysis results written to: 
+  IQ-TREE report:                wyniki/MB_model_LG_G4.iqtree
+  Maximum-likelihood tree:       wyniki/MB_model_LG_G4.treefile
+  Likelihood distances:          wyniki/MB_model_LG_G4.mldist
+  Screen log file:               wyniki/MB_model_LG_G4.log
+
+Date and Time: Sun Dec 13 18:31:53 2026
